@@ -4,6 +4,7 @@ class environment;
   monitor mon;
   reference_model rm;
   scoreboard sb;
+  coverage cov;
   
   mailbox # (transaction) gen2drv_mbox;
    mailbox # (transaction) mn2sb_mbox;
@@ -31,7 +32,7 @@ class environment;
     mon = new(vif,mn2sb_mbox,mn2rm_mbox);
     rm = new(mn2rm_mbox,rm2sb_mbox);
     sb = new(mn2sb_mbox,rm2sb_mbox);
-    
+    cov = new(vif);
   endfunction
   
   task run();

@@ -6,4 +6,5 @@ package alu_pkg;
   `include "reference_model.sv"
   `include "scoreboard.sv"
   `include "environment.sv"
+  `include "coverage.sv"
 endpackage
