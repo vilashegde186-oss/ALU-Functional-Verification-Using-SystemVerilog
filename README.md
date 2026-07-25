@@ -2,7 +2,7 @@ ALU Verification using SystemVerilog
 
 Project Overview
 
-This project demonstrates the verification of an 8-bit Arithmetic Logic Unit (ALU) using a layered SystemVerilog testbench architecture. The verification environment follows a modular approach with Generator, Driver, Monitor, Reference Model, Scoreboard, and Environment components communicating through mailboxes.
+This project demonstrates the verification of an 8-bit Arithmetic Logic Unit (ALU) using a layered SystemVerilog testbench architecture. The verification environment follows a modular approach with Generator, Driver, Monitor, Reference Model, Scoreboard, and Environment components communicating through mailboxes.This project also demonstrate functional coverage.
 
 The objective of this project is to verify the correctness of ALU operations using constrained-random stimulus and self-checking verification.
 
@@ -21,7 +21,7 @@ Features:
 - Reference Model for Expected Output Generation
 - Monitor for DUT Output Collection
 - Functional Verification of 20 Random Transactions
-- 100% Pass Results
+- 100% Pass Results it can be checked using coverage
 
 ALU Operations
 
@@ -44,6 +44,7 @@ reference_model.sv
 scoreboard.sv
 environment.sv
 alu_pkg.sv
+coverage.sv
 testbench.sv
 README.md
 
@@ -81,6 +82,11 @@ Environment:
 - Connects mailboxes
 - Starts and controls simulation
 
+Coverage:
+- Run the simulation
+- Generate the coverage report
+- Analyze coverage percentage
+
 
  Simulation Flow
 - Reset DUT
@@ -90,6 +96,7 @@ Environment:
 - Generate expected outputs
 - Compare expected vs actual results
 - Display verification summary
+- Analysing the function coverage
 
 
 Sample Simulation Output:
@@ -110,7 +117,6 @@ Learning Outcomes:
 
 
 Future Enhancements:
-- Functional Coverage
 - Assertions (SVA)
 - Coverage-driven Verification
 - UVM-based Verification Environment
